@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Café com Leite · Manaus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Karla:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cafe:#2b1a12;--sol:#e9a21b;--mata:#2f4a33;--creme:#f8efe0;--tinta:#2b1a12;--pad:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Karla,sans-serif;background:var(--creme);color:var(--tinta);font-size:17px;line-height:1.5;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Abril Fatface',serif;font-weight:400;line-height:1.05}
+.pic{overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover}
+section{padding:56px var(--pad)}
+.bt,.env{display:inline-block;background:var(--sol);color:var(--cafe);font-weight:800;padding:15px 22px;border-radius:4px;text-decoration:none;border:2px solid var(--cafe);box-shadow:4px 4px 0 var(--cafe)}
+.eyebrow{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.hero{background:var(--cafe);color:var(--creme);padding:0}
+.hero .pic{aspect-ratio:4/5;max-height:640px}
+.hero .tx{padding:34px var(--pad) 44px;border-top:10px solid var(--sol)}
+.hero h1{font-size:clamp(46px,13vw,84px);margin:10px 0 14px}.hero h1 em{color:var(--sol);font-style:normal}
+.hero p{max-width:34ch;margin-bottom:24px;color:#eadcc4}
+.hero .eyebrow{color:var(--sol)}
+.faixa{background:var(--sol);color:var(--cafe);padding:26px var(--pad);display:flex;gap:16px;align-items:baseline;justify-content:center;flex-wrap:wrap;text-align:center}
+.faixa b{font-family:'Abril Fatface';font-size:56px;font-weight:400;line-height:1}
+.faixa span{font-weight:800;max-width:24ch}
+.vit h2,.gal h2,.pedido h2,.faq h2,.hor h2,.deps h2,.loja h2{font-size:clamp(34px,10vw,56px);margin:8px 0 26px}
+.vit .eyebrow{color:var(--mata)}
+.card{background:#fff;border:2px solid var(--cafe);box-shadow:6px 6px 0 var(--sol);margin-bottom:34px}
+.card .pic{aspect-ratio:4/5}
+.ct{padding:20px 20px 24px;position:relative}
+.ct .n{font-family:'Abril Fatface';color:var(--sol);-webkit-text-stroke:1px var(--cafe);font-size:38px;position:absolute;top:-30px;right:16px;background:#fff;padding:0 8px;line-height:1.2}
+.ct h3{font-size:30px;margin-bottom:8px}.ct p{margin-bottom:18px;max-width:38ch}
+.loja{background:var(--mata);color:var(--creme)}
+.loja .eyebrow{color:var(--sol)}
+.loja .pic{aspect-ratio:4/3;border:3px solid var(--creme);margin-bottom:24px}
+.loja p{margin-bottom:14px;max-width:40ch}
+.frase{background:var(--sol);color:var(--cafe);text-align:center;padding:70px var(--pad)}
+.frase p{font-family:'Abril Fatface';font-size:clamp(30px,9vw,48px);line-height:1.1}
+.gal .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.g{overflow:hidden;border:2px solid var(--cafe);aspect-ratio:4/5}.g img{width:100%;height:100%;object-fit:cover}
+.g1{grid-row:span 1}
+.deps{background:var(--cafe);color:var(--creme)}
+.deps .eyebrow{color:var(--sol)}
+.dep{border-left:5px solid var(--sol);padding:4px 0 4px 18px;margin-bottom:30px}
+.dep blockquote{white-space:pre-line;font-size:18px}
+.dep figcaption{margin-top:10px;color:var(--sol);font-weight:800}
+.pedido{background:#fff;border-top:3px solid var(--cafe);border-bottom:3px solid var(--cafe)}
+.pedido fieldset{border:0;padding:0;margin-bottom:18px;display:grid;gap:10px}
+.pedido legend{font-weight:800;margin-bottom:12px;font-size:19px}
+.pedido label{display:block;padding:14px 16px;border:2px solid var(--cafe);background:var(--creme)}
+.pedido label input{margin-right:10px;accent-color:var(--cafe)}
+.pedido label:has(input[type=checkbox]:checked){background:var(--cafe);color:var(--creme)}
+.pedido label:has(:focus-visible){outline:3px solid var(--sol);outline-offset:2px}
+.pedido input[type=text]{width:100%;padding:14px;border:2px solid var(--cafe);font:inherit;margin:8px 0 18px;background:var(--creme)}
+.pedido [data-msg]{background:var(--creme);border-left:5px solid var(--sol);padding:14px 16px;margin-bottom:20px}
+.faq details{border-bottom:2px solid var(--cafe);padding:18px 0}
+.faq summary{font-weight:800;font-size:19px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::after{content:"+";font-family:'Abril Fatface';color:var(--mata);font-size:26px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin-top:12px;max-width:44ch}
+.hor{background:var(--mata);color:var(--creme)}
+.hor .eyebrow{color:var(--sol)}
+.hor ul{list-style:none;padding:0;margin-bottom:34px}
+.hor li{display:flex;flex-direction:column;padding:16px 0;border-bottom:1px solid rgba(248,239,224,.35)}
+.hor li span{font-weight:800;color:var(--sol)}.hor li b{font-weight:600;font-size:20px}
+.hor address{font-style:normal;font-size:19px;margin-bottom:24px}
+footer{background:var(--cafe);color:#eadcc4;text-align:center;padding:36px var(--pad) 110px;font-size:15px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:860px){
+ section{padding:90px max(40px,calc((100vw - 1120px)/2))}
+ .hero{display:grid;grid-template-columns:1.1fr 1fr;min-height:100vh}
+ .hero .pic{aspect-ratio:auto;max-height:none;height:100%}
+ .hero .tx{align-self:center;border-top:0;border-left:10px solid var(--sol);padding:60px}
+ .vit .lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:34px}
+ .vit .lista .card{margin:0}.vit .lista .card:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+ .gal .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .deps .lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+ .fixo{display:none}
+}
+</style></head><body>
+<header class="hero"><div class="pic" data-entra="foto"><img src="img/hero.jpg" alt="Caixinhas de doces, suco e café com leite sobre a mesa" width="1080" height="1350"></div>
+<div class="tx"><p class="eyebrow" data-abre="0">Cafeteria · Manaus</p><h1 data-abre="1">Café <em>com</em> Leite</h1><p data-abre="2">Café da manhã, tapioca, misto, café gelado e doces em caixinha. Escolha o que quer e peça pelo WhatsApp.</p><div data-abre="3"><a data-btn class="bt" href="#pedido">Monte o seu pedido</a></div></div></header>
+<div class="faixa"><b>4,4</b><span>nota no Google, com 1.266 avaliações</span></div>
+<section class="vit" id="vitrine"><p class="eyebrow">O que tem na mesa</p><h2>Da manhã ao café da tarde</h2><div class="lista"><article class="card" data-entra="sobe"><div class="pic"><img src="img/manha.jpg" alt="Café da manhã" loading="lazy"></div><div class="ct"><span class="n">01</span><h3>Café da manhã</h3><p>Prato da manhã com café preto, pronto na mesa.</p><a data-btn class="bt" href="https://wa.me/5592984306307?text=Oi%2C%20Caf%C3%A9%20com%20Leite%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20caf%C3%A9%20da%20manh%C3%A3." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/misto.jpg" alt="Misto com café com leite" loading="lazy"></div><div class="ct"><span class="n">02</span><h3>Misto com café com leite</h3><p>Misto na tábua, ovos mexidos e a xícara de café com leite.</p><a data-btn class="bt" href="https://wa.me/5592984306307?text=Oi%2C%20Caf%C3%A9%20com%20Leite%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20misto." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/gelado.jpg" alt="Café gelado" loading="lazy"></div><div class="ct"><span class="n">03</span><h3>Café gelado</h3><p>No copo com o rótulo da casa, cremoso por cima.</p><a data-btn class="bt" href="https://wa.me/5592984306307?text=Oi%2C%20Caf%C3%A9%20com%20Leite%21%20Vim%20pelo%20site%20e%20quero%20pedir%20o%20caf%C3%A9%20gelado." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/tapioca.jpg" alt="Tapioca recheada" loading="lazy"></div><div class="ct"><span class="n">04</span><h3>Tapioca recheada</h3><p>Tapioca dourada na chapa, recheada, com o café ao lado.</p><a data-btn class="bt" href="https://wa.me/5592984306307?text=Oi%2C%20Caf%C3%A9%20com%20Leite%21%20Vim%20pelo%20site%20e%20quero%20pedir%20a%20tapioca%20recheada." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/doces.jpg" alt="Doces e salgados em caixinhas" loading="lazy"></div><div class="ct"><span class="n">05</span><h3>Doces e salgados em caixinhas</h3><p>Caixinhas de papel craft com doces, folhados e pão de queijo, para levar ou dividir na mesa.</p><a data-btn class="bt" href="https://wa.me/5592984306307?text=Oi%2C%20Caf%C3%A9%20com%20Leite%21%20Vim%20pelo%20site%20e%20quero%20pedir%20doces%20e%20salgados%20em%20caixinha." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></section>
+<section class="loja"><p class="eyebrow">A casa</p><h2>Salão cheio, mesa posta</h2><div class="pic" data-entra="foto"><img src="img/loja.jpg" alt="Salão do Café com Leite com mesas e clientes" loading="lazy"></div><p>O salão tem parede verde com a marca da casa e parede amarela ao fundo, mesas de madeira e balcão de atendimento.</p><p>Fica na Rua Rio Jamary, 23, no bairro Nossa Senhora das Graças.</p></section>
+<div class="frase"><p data-palavras>Escolha o que quer, monte o pedido e a mensagem já vai pronta para o WhatsApp.</p></div>
+<section class="gal"><p class="eyebrow">De perto</p><h2>Detalhes da casa</h2><div class="grid"><div class="g g0"><img src="img/g-garrafa.jpg" alt="Garrafas térmicas e café na mesa" loading="lazy"></div><div class="g g1"><img src="img/g-suco.jpg" alt="Suco na garrafa da casa" loading="lazy"></div><div class="g g2"><img src="img/g-rotulo.jpg" alt="Rótulo do Café com Leite no copo" loading="lazy"></div><div class="g g3"><img src="img/g-ovos.jpg" alt="Ovos mexidos na tigela" loading="lazy"></div><div class="g g4"><img src="img/g-garfo.jpg" alt="Tapioca com garfo e café" loading="lazy"></div><div class="g g5"><img src="img/g-fruta.jpg" alt="Copinho de frutas" loading="lazy"></div></div></section>
+<section class="pedido" id="pedido"><p class="eyebrow">Monte o pedido</p><h2>O que vai hoje?</h2>
+<form data-pedido="5592984306307" data-oi="Oi, Café com Leite! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>Marque o que quer</legend><label><input type="checkbox" value="café da manhã" checked>café da manhã</label><label><input type="checkbox" value="misto">misto</label><label><input type="checkbox" value="café gelado">café gelado</label><label><input type="checkbox" value="tapioca recheada">tapioca recheada</label><label><input type="checkbox" value="doces e salgados em caixinha">doces e salgados em caixinha</label></fieldset><label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Café com Leite! Vim pelo site e quero fazer um pedido.</p><a data-btn data-envia class="env" href="https://wa.me/5592984306307" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="faq"><p class="eyebrow">Dúvidas</p><h2>Antes de pedir</h2><details><summary>Como eu peço?</summary><p>Marque o que quer no “monte o pedido” e envie. A mensagem já vai pronta no WhatsApp.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, pelo WhatsApp.</p></details><details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details><details><summary>Qual o horário?</summary><p>Todos os dias das 07:00 às 12:00. De segunda a sexta também das 15:00 às 19:30.</p></details><details><summary>Dá para ir aí?</summary><p>Dá. Fica na R. Rio Jamary, 23, Nossa Senhora das Graças, Manaus. Clientes contam que o ambiente é climatizado.</p></details></section>
+<section class="hor"><p class="eyebrow">Horário e endereço</p><h2>Venha tomar um café</h2><ul><li><span>Segunda a sexta</span><b>07:00 às 12:00 e 15:00 às 19:30</b></li><li><span>Sábado</span><b>07:00 às 12:00</b></li><li><span>Domingo</span><b>07:00 às 12:00</b></li></ul><address>R. Rio Jamary, 23<br>Nossa Senhora das Graças, Manaus - AM<br>CEP 69053-560</address><a data-btn class="bt" href="https://maps.google.com/?cid=15046718376137520244" target="_blank" rel="noopener">Ver no mapa</a></section>
+<section class="deps"><p class="eyebrow">Quem foi</p><h2>Quem deu 5 estrelas</h2><div class="lista"><figure class="dep" data-entra="sobe"><blockquote>Tudo muito bom!
+
+Iniciando pelo atendimento, todos muito bem simpáticos e a disposição, comida chega muito rápido e tudo muito saboroso e de qualidade.
+
+Grande diferencial é que aceita Pet 👏🏽👏🏽
+
+Super indico!!!</blockquote><figcaption>Pedro C. · 5 estrelas no Google</figcaption></figure><figure class="dep" data-entra="sobe"><blockquote>Ótima opção pra café da manhã com alimentos ótimos. Vi essa semana grande repercussão sobre esse café e atendendo a campanha de recomendação vim conferir com a minha família. Atendimento rápido, ambiente climatizado e tudo de bom. Vem conferir.</blockquote><figcaption>Denys C. · 5 estrelas no Google</figcaption></figure><figure class="dep" data-entra="sobe"><blockquote>O lugar é uma fofura. O atendimento é rápido.O cardápio é bem variado,atende todos os gostos e o preço é justo. Por todo lado percebemos o zelo das proprietárias. Percebemos também que todos seguem os protocolos com relação a Covid inclusive tem mesas na área externa,numa área bem ventilada. Para crianças tem até um parquinho. Eu adorei o ambiente atendimento e cardápio, tudo❤</blockquote><figcaption>Valdeane S. · 5 estrelas no Google</figcaption></figure><figure class="dep" data-entra="sobe"><blockquote>Lugar maravilhoso, aconchegante com um café regional delicioso! A dona super atenciosa! Vale a pena aproveitar esse lugar maravilhoso!</blockquote><figcaption>Catia T. · 5 estrelas no Google</figcaption></figure></div></section>
+<footer>Café com Leite · R. Rio Jamary, 23 · Manaus - AM</footer>
+<a data-btn class="env fixo" id="fixo" href="https://wa.me/5592984306307?text=Oi%2C%20Caf%C3%A9%20com%20Leite%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script src="kit.js" defer></script>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+</body></html>
